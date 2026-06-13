@@ -1,0 +1,9 @@
+# Ignore local secrets
+secrets.h
+
+# Ignore environment files
+.env
+
+# Ignore IDE files
+.vscode/
+.DS_Store
